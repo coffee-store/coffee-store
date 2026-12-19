@@ -1,0 +1,170 @@
+
+  body {
+    background-color:#F7F1E8 ;
+    color: #4A3028;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+
+.menu{
+background-color: rgb(60, 29, 6);   
+  padding: 10px; 
+}
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.menu li {
+  display: inline-block;
+  margin: 0 10px;
+}
+.menu a {
+  display: inline-block;
+  color: rgb(60, 29, 6);
+  text-decoration: none;
+  padding: 10px 20px;
+ border-radius: 20px;
+  background-color: wheat;}
+ 
+  .menu a:hover {
+  background-color: rgb(97, 65, 50);
+}
+
+
+.menu a {
+  transition: all 0.4s;
+}
+
+.menu a.active {
+  color: beige;
+}
+
+.menu a {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.menu a {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.menu a:hover {
+  transform: scale(1.1);
+}
+
+.home {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background-color:rgb(60, 29, 6);
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color:bisque;
+
+}
+.text{
+ font: size 20px;;   
+}
+.half {
+  flex: 1;
+}
+
+
+
+.featured {
+    text-align: center;
+    padding: 40px;
+}
+
+.featured h2 {
+    color: #3c1d06;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.featured > p {
+    color: #654735;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product-card {
+    width: 30%;
+    background-color:rgb(60, 29, 6);
+    padding: 15px;
+    border-radius: 12px;
+    transition: all 0.4s;
+}
+
+.product-card img {
+    width: 100%;
+   
+    border-radius: 10px;
+}
+
+.product-card h3 {
+    color:bisque;
+    margin: 15px;
+}
+
+.product-card p {
+    color:bisque;
+    font-size: 18px;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.more {
+    display: inline-block;
+    background-color: #3c1d06;
+    color: bisque;
+    padding: 12px 25px;
+    margin-top: 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: all 0.4s;
+}
+
+.more:hover {
+    background-color: #b58b68;
+}
+
+.view-products {
+    text-align: center;
+    margin: 20px;
+}
+
+.view-products a {
+    display: inline-block;
+    background-color: rgb(60, 29, 6) ;
+    color:wheat;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-size: 18px;
+}
+
+.view-products a:hover {
+    background-color: rgb(97, 65, 50);
+}
+.table td {
+    text-align: center;
+
+}
+
+.table th {
+    text-align: center;
+  
+}
